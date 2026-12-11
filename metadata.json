@@ -1,0 +1,8 @@
+{
+  "name": "Remix The Bear English",
+  "description": "A tactile English learning studio featuring daily vocabulary flashcards across three difficulty levels, guided reading passages, 20 structured writing lessons, a free-writing notebook, and direct Korean, Japanese, German, and Spanish translations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
